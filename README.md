@@ -1,52 +1,66 @@
-
 # Bobby Bilo
 
-### Cornell University | College of Engineering | Class of 2030
+**Cornell University · College of Engineering · Class of 2030**
 
-Engineering student interested in electrical and computer
-engineering, computational finance, autonomous systems,
-and applied mathematics.
+I'm an engineering student pursuing electrical and computer engineering, with interests in embedded systems, computer architecture, computer vision, and computational modeling. I enjoy turning engineering principles into working prototypes and learning how to test them.
 
-## Technical Interests
+I'm currently seeking **Summer 2027 engineering internships** and undergraduate research opportunities.
 
-- Embedded Systems & Computer Architecture
-- Machine Learning & Computer Vision
-- Quantitative Finance
-- Robotics & Autonomous Systems
-- Numerical Methods & Optimization
+[LinkedIn](https://www.linkedin.com/in/bobby-bilo-88ba33356/) · [GitHub repositories](https://github.com/bobbybilo?tab=repositories)
 
-## Languages & Tools
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+## Featured projects
 
-## Personal Projects
+### [KickSim](https://github.com/bobbybilo/kick-sim) — Sports computer vision
 
-- **[KickSim](https://github.com/bobbybilo/kick-sim)** — Collaborative iOS computer-vision prototype for football punting motion analysis, built around pose landmarks and image-space ankle velocity.
-- **VoltView** — Solar energy anomaly detection
-  and power generation forecasting.
+A collaborative iOS prototype that uses human-pose estimation to explore football punting biomechanics. The camera pipeline tracks ankle motion in image coordinates, estimates image-space velocity, and visualizes candidate kicking events.
 
-## Engineering Explorations
+**Tools:** Swift, Xcode, AVFoundation, Apple Vision
 
-A collection of AI-assisted educational prototypes
-exploring engineering algorithms and computational systems. These are learning projects rather than production systems; see each repository for its implementation, assumptions and validation.
+**Next steps:** validate detection on recorded kicks, calibrate camera measurements, and investigate ball tracking and trajectory estimation.
 
-| Project | Focus |
-|---|---|
-| [SiliconLab](https://github.com/bobbybilo/SiliconLab) | CPU emulation and computer architecture |
-| [ThermalCore](https://github.com/bobbybilo/ThermalCore) | Numerical heat diffusion |
-| [GridPulse](https://github.com/bobbybilo/GridPulse) | Power-grid cascade simulation |
-| [MicroRTOS](https://github.com/bobbybilo/MicroRTOS) | Real-time scheduling |
-| [DeepSignal](https://github.com/bobbybilo/DeepSignal) | Acoustic signal processing |
-| [DarkPool](https://github.com/bobbybilo/DarkPool) | Financial Engineering |
-| [Abyss](https://github.com/bobbybilo/Abyss) | Autonomous Navigation |
-| [OrbitWatch](https://github.com/bobbybilo/OrbitWatch) | Orbital Mechanics |
+### [SiliconLab](https://github.com/bobbybilo/SiliconLab) — Computer architecture
 
-## Education
+An educational 8-bit CPU emulator written in C++ to explore instruction execution, processor state, and memory.
 
-Cornell University — College of Engineering
-Class of 2030
+## Engineering portfolio
+
+| Project | Engineering focus | Language |
+| :--- | :--- | :--- |
+| [MicroRTOS](https://github.com/bobbybilo/MicroRTOS) | Real-time task scheduling and embedded systems | C |
+| [DeepSignal](https://github.com/bobbybilo/DeepSignal) | Acoustic signals and frequency analysis | Python |
+| [ThermalCore](https://github.com/bobbybilo/ThermalCore) | Numerical modeling of heat diffusion | C++ |
+| [GridPulse](https://github.com/bobbybilo/GridPulse) | Simplified electrical-grid cascading failures | Python |
+| [Abyss](https://github.com/bobbybilo/Abyss) | Underwater autonomous navigation simulation | Python |
+| [OrbitWatch](https://github.com/bobbybilo/OrbitWatch) | Orbital mechanics simulation | Python |
+| [DarkPool](https://github.com/bobbybilo/DarkPool) | Limit order book simulation | C++ |
+
+These engineering explorations are AI-assisted educational prototypes. They are intended for learning, experimentation, and validation, not production deployment.
+
+**VoltView:** A separate data-science project exploring solar energy anomaly detection and power-generation forecasting.
+
+## Technical toolkit
+
+| Area | Tools and languages |
+| :--- | :--- |
+| Programming | Python · C · C++ · Swift |
+| Data & machine learning | NumPy · pandas · scikit-learn |
+| Development & visualization | Git · GitHub · Xcode · Streamlit · Plotly |
+| Engineering design | AutoCAD |
+
+## Engineering experience
+
+- **Independent Consultants and Engineers:** Field materials testing, site inspections, and quality-control documentation.
+- **Dico Inc.:** Construction engineering support, quantity calculations, and AutoCAD drawings.
+- **Cornell Sprint Football:** Student-athlete, combining engineering coursework with collegiate athletics.
+
+## Currently learning
+
+- Digital logic and processor architecture
+- Embedded systems and real-time scheduling
+- Signal processing and numerical simulation
+
+---
+
+Interested in engineering research, hardware/software systems, and collaborative projects? [Connect with me on LinkedIn](https://www.linkedin.com/in/bobby-bilo-88ba33356/).
